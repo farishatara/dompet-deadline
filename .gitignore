@@ -1,0 +1,6 @@
+target/
+.vscode/
+.idea/
+*.db
+*.sqlite
+*.log
